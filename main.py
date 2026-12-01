@@ -218,7 +218,7 @@ while True:
         current_time = pygame.time.get_ticks()
         keys = pygame.key.get_pressed()
 
-        fall_interval = 200
+        fall_interval = max(200, 300 - game.lines_cleared * 5)
 
         if keys[pygame.K_DOWN]:
             fall_interval = 90
